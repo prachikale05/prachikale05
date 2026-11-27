@@ -173,7 +173,7 @@ Outside of code, I lead and organise: Event Management Head at the Students Asso
 
 ### 🎬 Project Flow
 
-Uploading FSP_Graphite_to_Graphene_Flowchart.mp4…
+https://github.com/user-attachments/assets/d1939ecc-8edd-4117-bff9-c557e3d8b80e
 
 **🔎 Key learnings:**
 - At ~12,000 RPM the tool softened and carbon sparked, so the working window was narrowed to 1000–2000 RPM.
