@@ -171,6 +171,10 @@ Outside of code, I lead and organise: Event Management Head at the Students Asso
 | Thermal diffusivity (25 °C) | 53.0 mm²/s | 207.5 mm²/s | +291.7% (3.92×) |
 | Electrical conductivity | 0.138 %IACS | 0.141 %IACS | Marginal |
 
+### 🎬 Project Flow
+
+Uploading FSP_Graphite_to_Graphene_Flowchart.mp4…
+
 **🔎 Key learnings:**
 - At ~12,000 RPM the tool softened and carbon sparked, so the working window was narrowed to 1000–2000 RPM.
 - The HDS-15/H13 steel tool wore badly under aggressive conditions, so tungsten carbide tooling is being evaluated.
