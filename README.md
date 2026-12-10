@@ -214,8 +214,6 @@ Outside of code, I lead and organise: Event Management Head at the Students Asso
 
 ---
 
----
-
 ## 📫 Let's Connect
 
 <div align="center">
