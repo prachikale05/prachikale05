@@ -214,15 +214,6 @@ Outside of code, I lead and organise: Event Management Head at the Students Asso
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=prachikale05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prachikale05&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-</div>
-
 ---
 
 ## 📫 Let's Connect
